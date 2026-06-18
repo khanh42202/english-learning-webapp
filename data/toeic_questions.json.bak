@@ -1,0 +1,402 @@
+[
+  {
+    "id": "toeic-p5-1",
+    "question": "The board of directors unanimously approved the ________ of the new marketing campaign proposed by the advertising agency.",
+    "options": ["A) implement", "B) implementation", "C) implementing", "D) implemented"],
+    "answer": "B) implementation",
+    "explanation": "Giải thích: Sau mạo từ 'the' và trước giới từ 'of' cần một danh từ. 'implementation' (sự thực hiện/triển khai) là danh từ chính xác. Dịch nghĩa: Ban giám đốc đã nhất trí thông qua việc triển khai chiến dịch tiếp thị mới do công ty quảng cáo đề xuất.",
+    "category": "Word Form (Noun)"
+  },
+  {
+    "id": "toeic-p5-2",
+    "question": "Ms. Reynolds has been requested to submit a ________ schedule for the upcoming renovation project by Friday afternoon.",
+    "options": ["A) detail", "B) details", "C) detailed", "D) detailing"],
+    "answer": "C) detailed",
+    "explanation": "Giải thích: Trước danh từ 'schedule' cần một tính từ bổ nghĩa. 'detailed' (chi tiết) là phân từ đóng vai trò tính từ. Dịch nghĩa: Bà Reynolds đã được yêu cầu nộp một lịch trình chi tiết cho dự án cải tạo sắp tới trước chiều thứ Sáu.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-3",
+    "question": "________ the unfavorable weather conditions, the outdoor corporate event was executed successfully without any major delays.",
+    "options": ["A) Although", "B) Despite", "C) Because", "D) Since"],
+    "answer": "B) Despite",
+    "explanation": "Giải thích: Sau chỗ trống là một cụm danh từ 'the unfavorable weather conditions' (điều kiện thời tiết không thuận lợi). Do đó ta chọn giới từ chỉ sự nhượng bộ 'Despite' (Mặc dù). 'Although' + mệnh đề; 'Because/Since' chỉ nguyên nhân. Dịch nghĩa: Mặc dù điều kiện thời tiết không thuận lợi, sự kiện ngoài trời của công ty đã được tổ chức thành công mà không có sự chậm trễ lớn nào.",
+    "category": "Conjunctions (Nhượng bộ)"
+  },
+  {
+    "id": "toeic-p5-4",
+    "question": "The new software system will allow employees to access client records much ________ than the previous version.",
+    "options": ["A) more quickly", "B) quick", "C) most quickly", "D) quicker"],
+    "answer": "A) more quickly",
+    "explanation": "Giải thích: Sau động từ 'access' cần một trạng từ bổ nghĩa cho hành động này. Phía sau có từ 'than' báo hiệu so sánh hơn. 'more quickly' (nhanh hơn) là trạng từ so sánh hơn chính xác (quicker thường là tính từ so sánh hơn). Dịch nghĩa: Hệ thống phần mềm mới sẽ cho phép nhân viên truy cập hồ sơ khách hàng nhanh hơn nhiều so với phiên bản trước.",
+    "category": "Comparison (Adverb)"
+  },
+  {
+    "id": "toeic-p5-5",
+    "question": "The marketing manager requested that all department members ________ their weekly progress reports by 5:00 PM on Thursday.",
+    "options": ["A) submit", "B) submits", "C) submitted", "D) submitting"],
+    "answer": "A) submit",
+    "explanation": "Giải thích: Cấu trúc giả định (Subjunctive Mode) với động từ yêu cầu: `S1 + request/suggest/demand + that + S2 + V_bare (nguyên thể không chia)`. Do đó chọn 'submit'. Dịch nghĩa: Trưởng phòng tiếp thị yêu cầu tất cả các thành viên trong bộ phận nộp báo cáo tiến độ hàng tuần của họ trước 5 giờ chiều thứ Năm.",
+    "category": "Subjunctive (Thể giả định)"
+  },
+  {
+    "id": "toeic-p5-6",
+    "question": "The factory's daily output has increased significantly ________ the installation of advanced automated machinery last month.",
+    "options": ["A) since", "B) during", "C) until", "D) while"],
+    "answer": "A) since",
+    "explanation": "Giải thích: Mệnh đề chính chia ở Hiện tại hoàn thành 'has increased', mệnh đề thời gian chỉ mốc trong quá khứ 'last month'. Từ nối phù hợp nhất là 'since' (kể từ khi). Dịch nghĩa: Sản lượng hàng ngày của nhà máy đã tăng lên đáng kể kể từ khi lắp đặt máy móc tự động tiên tiến vào tháng trước.",
+    "category": "Prepositions (Thời gian)"
+  },
+  {
+    "id": "toeic-p5-7",
+    "question": "Employees who wish to receive reimbursement for travel expenses must submit all ________ receipts within ten business days.",
+    "options": ["A) original", "B) originate", "C) origin", "D) originally"],
+    "answer": "A) original",
+    "explanation": "Giải thích: Trước danh từ 'receipts' cần một tính từ bổ nghĩa. 'original' (gốc/bản gốc) là tính từ chính xác. Dịch nghĩa: Những nhân viên muốn nhận tiền hoàn trả cho các chi phí đi lại phải nộp tất cả các hóa đơn gốc trong vòng mười ngày làm việc.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-8",
+    "question": "The company's profits declined in the second quarter ________ rising material costs and supply chain disruptions.",
+    "options": ["A) because of", "B) due to the fact that", "C) as", "D) in order to"],
+    "answer": "A) because of",
+    "explanation": "Giải thích: Phía sau khoảng trống là cụm danh từ 'rising material costs and...' (chi phí nguyên vật liệu tăng cao...). Do đó ta cần một giới từ chỉ nguyên nhân như 'because of' hoặc 'due to'. 'due to the fact that' + mệnh đề; 'as' + mệnh đề; 'in order to' + V_inf. Dịch nghĩa: Lợi nhuận của công ty giảm trong quý hai do chi phí nguyên vật liệu tăng và chuỗi cung ứng bị gián đoạn.",
+    "category": "Conjunctions (Nguyên nhân)"
+  },
+  {
+    "id": "toeic-p5-9",
+    "question": "Mr. Sterling, ________ office is on the fifth floor, will lead the negotiation team in tomorrow's merger talks.",
+    "options": ["A) who", "B) whom", "C) whose", "D) which"],
+    "answer": "C) whose",
+    "explanation": "Giải thích: Đây là mệnh đề quan hệ chỉ sự sở hữu. 'office' là danh từ thuộc sở hữu của Mr. Sterling ➡️ Dùng đại từ quan hệ sở hữu 'whose' (whose + Noun). Dịch nghĩa: Ông Sterling, người có văn phòng ở tầng năm, sẽ dẫn đầu đội đàm phán trong các cuộc đối thoại sáp nhập ngày mai.",
+    "category": "Relative Pronouns"
+  },
+  {
+    "id": "toeic-p5-10",
+    "question": "The renovation of the main lobby will be completed ________ schedule, allowing the grand reopening to take place next month as planned.",
+    "options": ["A) ahead of", "B) onto", "C) beside", "D) along"],
+    "answer": "A) ahead of",
+    "explanation": "Giải thích: Cụm giới từ cố định 'ahead of schedule' (trước lịch trình/tiến độ). Dịch nghĩa: Việc cải tạo sảnh chính sẽ được hoàn thành trước thời hạn, cho phép lễ khai trương trở lại diễn ra vào tháng tới như kế hoạch.",
+    "category": "Collocation"
+  },
+  {
+    "id": "toeic-p5-11",
+    "question": "The CEO announced that the corporation will ________ merge with its primary competitor to expand its global market share.",
+    "options": ["A) short", "B) shortly", "C) shortness", "D) shorten"],
+    "answer": "B) shortly",
+    "explanation": "Giải thích: Đứng giữa trợ động từ 'will' và động từ thường 'merge' cần một trạng từ để bổ nghĩa cho động từ. 'shortly' (sắp/sớm) là trạng từ. Dịch nghĩa: Giám đốc điều hành tuyên bố rằng tập đoàn sẽ sớm sáp nhập với đối thủ cạnh tranh chính của mình để mở rộng thị phần toàn cầu.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-12",
+    "question": "The executive assistant checked the conference room schedule to see if it could ________ the large delegation from Tokyo.",
+    "options": ["A) accommodate", "B) accommodation", "C) accommodating", "D) accommodative"],
+    "answer": "A) accommodate",
+    "explanation": "Giải thích: Sau động từ khuyết thiếu 'could' cần một động từ nguyên mẫu (V_inf). 'accommodate' (chứa/đáp ứng chỗ ngồi cho ai) là động từ nguyên mẫu. Dịch nghĩa: Trợ lý giám đốc đã kiểm tra lịch phòng hội nghị để xem liệu nó có thể đáp ứng đủ chỗ cho phái đoàn lớn từ Tokyo hay không.",
+    "category": "Word Form (Verb)"
+  },
+  {
+    "id": "toeic-p5-13",
+    "question": "Although the budget proposal was initially rejected, the board found the revised version ________ acceptable.",
+    "options": ["A) total", "B) totally", "C) totality", "D) totalize"],
+    "answer": "B) totally",
+    "explanation": "Giải thích: Trước tính từ 'acceptable' cần một trạng từ mức độ để bổ nghĩa. 'totally' (hoàn toàn) là trạng từ chính xác. Dịch nghĩa: Mặc dù đề xuất ngân sách ban đầu bị từ chối, ban giám đốc thấy phiên bản sửa đổi hoàn toàn chấp nhận được.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-14",
+    "question": "Customer service representatives are instructed to address inquiries in a ________ and professional manner.",
+    "options": ["A) promptness", "B) prompt", "C) promptly", "D) prompted"],
+    "answer": "B) prompt",
+    "explanation": "Giải thích: Cấu trúc song song liên kết bằng 'and' ('... and professional manner'). 'professional' là tính từ đứng trước danh từ 'manner', do đó từ đứng trước 'and' cũng phải là một tính từ. 'prompt' (nhanh chóng/kịp thời) là tính từ. Dịch nghĩa: Các đại diện dịch vụ khách hàng được hướng dẫn giải quyết các thắc mắc một cách nhanh chóng và chuyên nghiệp.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-15",
+    "question": "The legal department advised that all contracts be reviewed thoroughly ________ signing to avoid potential litigation.",
+    "options": ["A) prior to", "B) because of", "C) in front of", "D) rather than"],
+    "answer": "A) prior to",
+    "explanation": "Giải thích: Cụm giới từ 'prior to' = 'before' (trước khi). Đằng sau có V_ing 'signing' nên chọn giới từ. Dịch nghĩa: Bộ phận pháp lý khuyên rằng tất cả các hợp đồng nên được xem xét kỹ lưỡng trước khi ký để tránh các vụ kiện tụng tiềm tàng.",
+    "category": "Prepositions (Thương mại)"
+  },
+  {
+    "id": "toeic-p5-16",
+    "question": "The research team was commended for conducting the clinical trial ________ within the strict budget constraints.",
+    "options": ["A) successfully", "B) success", "C) successful", "D) succeed"],
+    "answer": "A) successfully",
+    "explanation": "Giải thích: Để bổ nghĩa cho danh động từ 'conducting' hoặc cả cụm động từ 'conducting the trial', ta cần một trạng từ. 'successfully' (một cách thành công) là trạng từ chính xác. Dịch nghĩa: Nhóm nghiên cứu đã được khen ngợi vì tiến hành thử nghiệm lâm sàng thành công trong giới hạn ngân sách nghiêm ngặt.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-17",
+    "question": "The software update will be automatically installed on all corporate laptops ________ the IT team completes testing.",
+    "options": ["A) once", "B) during", "C) despite", "D) because of"],
+    "answer": "A) once",
+    "explanation": "Giải thích: Khoảng trống đứng trước một mệnh đề ('the IT team completes testing'). Ta loại 'during', 'despite', 'because of' vì chúng là giới từ. 'once' (ngay khi/một khi) là liên từ phù hợp. Dịch nghĩa: Bản cập nhật phần mềm sẽ tự động được cài đặt trên tất cả máy tính xách tay của công ty ngay khi nhóm CNTT hoàn thành việc kiểm thử.",
+    "category": "Conjunctions (Thời gian)"
+  },
+  {
+    "id": "toeic-p5-18",
+    "question": "Due to unexpected system maintenance, access to the online portal will be ________ unavailable from 2:00 AM to 5:00 AM.",
+    "options": ["A) temporary", "B) temporarily", "C) temporariness", "D) temporaries"],
+    "answer": "B) temporarily",
+    "explanation": "Giải thích: Trước tính từ 'unavailable' (không khả dụng) cần một trạng từ để bổ nghĩa. 'temporarily' (tạm thời) là trạng từ chính xác. Dịch nghĩa: Do bảo trì hệ thống ngoài dự kiến, quyền truy cập vào cổng trực tuyến sẽ tạm thời không khả dụng từ 2 giờ sáng đến 5 giờ sáng.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-19",
+    "question": "The HR department plans to launch a new employee wellness initiative in ________ with the local health institute.",
+    "options": ["A) collaborate", "B) collaboration", "C) collaborative", "D) collaboratively"],
+    "answer": "B) collaboration",
+    "explanation": "Giải thích: Cấu trúc giới từ 'in + Noun + with': 'in collaboration with' (hợp tác với ai/cơ quan nào). Dịch nghĩa: Bộ phận nhân sự có kế hoạch triển khai một sáng kiến chăm sóc sức khỏe mới cho nhân viên khi hợp tác với viện y tế địa phương.",
+    "category": "Word Form (Noun)"
+  },
+  {
+    "id": "toeic-p5-20",
+    "question": "The newly hired accountant has already demonstrated a remarkable ________ to learn the complex budgeting software.",
+    "options": ["A) capable", "B) ability", "C) capably", "D) active"],
+    "answer": "B) ability",
+    "explanation": "Giải thích: Sau mạo từ và tính từ 'a remarkable' cần một danh từ. 'ability' (khả năng) đi kèm giới từ 'to' ('ability to do something' - khả năng làm gì). 'capable' là tính từ đi với 'of'. Dịch nghĩa: Kế toán mới được thuê đã chứng minh một khả năng đáng chú ý trong việc học phần mềm lập ngân sách phức tạp.",
+    "category": "Vocabulary & Collocation"
+  },
+  {
+    "id": "toeic-p5-21",
+    "question": "Customers who return items without a valid receipt are eligible for a store credit ________ a cash refund.",
+    "options": ["A) in case of", "B) rather than", "C) because of", "D) on behalf of"],
+    "answer": "B) rather than",
+    "explanation": "Giải thích: Cụm từ 'rather than' có nghĩa là 'thay vì / hơn là'. Dịch nghĩa: Những khách hàng trả lại hàng mà không có hóa đơn hợp lệ sẽ đủ điều kiện nhận điểm thưởng cửa hàng thay vì hoàn tiền mặt.",
+    "category": "Conjunctions"
+  },
+  {
+    "id": "toeic-p5-22",
+    "question": "Unless the contract is signed by both parties, the agreement is not legally ________.",
+    "options": ["A) bind", "B) binding", "C) bound", "D) binder"],
+    "answer": "B) binding",
+    "explanation": "Giải thích: Sau trạng từ 'legally' và động từ 'is' cần một tính từ. 'binding' (ràng buộc / có tính chất ràng buộc pháp lý) là tính từ chính xác. Dịch nghĩa: Trừ khi hợp đồng được ký kết bởi cả hai bên, thỏa thuận này không có giá trị ràng buộc về mặt pháp lý.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-23",
+    "question": "The supervisor asked that all shift schedules ________ finalized before the end of the week.",
+    "options": ["A) be", "B) are", "C) was", "D) were"],
+    "answer": "A) be",
+    "explanation": "Giải thích: Cấu trúc giả định (Subjunctive Mode) với động từ yêu cầu ở thể bị động: `S1 + ask + that + S2 + (should) be + V3/ed`. Do đó chọn động từ nguyên thể 'be'. Dịch nghĩa: Người giám sát yêu cầu tất cả lịch trình ca làm việc phải được hoàn thành trước cuối tuần.",
+    "category": "Subjunctive (Bị động giả định)"
+  },
+  {
+    "id": "toeic-p5-24",
+    "question": "The new project proposal has received strong support from ________ who reviewed the preliminary drafts.",
+    "options": ["A) those", "B) these", "C) anyone", "D) someone"],
+    "answer": "A) those",
+    "explanation": "Giải thích: Cụm 'those who' (những người mà) là đại từ chỉ người số nhiều. 'anyone who' dùng cho số ít (sau who động từ chia số ít, ở đây động từ 'reviewed' chia quá khứ nhưng nghĩa của ngữ cảnh hướng tới những người xem). Dịch nghĩa: Đề xuất dự án mới nhận được sự ủng hộ mạnh mẽ từ những người đã xem xét các bản thảo sơ bộ.",
+    "category": "Pronouns"
+  },
+  {
+    "id": "toeic-p5-25",
+    "question": "The technical support team resolved the network disruption ________, minimizing any negative impact on company productivity.",
+    "options": ["A) efficiently", "B) efficiency", "C) efficient", "D) efficacies"],
+    "answer": "A) efficiently",
+    "explanation": "Giải thích: Trạng từ 'efficiently' bổ nghĩa cho động từ 'resolved' (giải quyết một cách hiệu quả). Dịch nghĩa: Nhóm hỗ trợ kỹ thuật đã giải quyết sự cố mạng một cách hiệu quả, giảm thiểu mọi tác động tiêu cực đến năng suất của công ty.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-26",
+    "question": "Our company offers a ________ range of financial services designed to help small businesses manage their cash flow.",
+    "options": ["A) comprehend", "B) comprehensive", "C) comprehensively", "D) comprehension"],
+    "answer": "B) comprehensive",
+    "explanation": "Giải thích: Đứng trước danh từ 'range' cần một tính từ bổ nghĩa. 'comprehensive' (toàn diện / bao quát) là tính từ phù hợp nhất. Dịch nghĩa: Công ty chúng tôi cung cấp một loạt dịch vụ tài chính toàn diện được thiết kế để giúp các doanh nghiệp nhỏ quản lý dòng tiền của họ.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-27",
+    "question": "Proposals for the upcoming city development project must be submitted by the end of the month, ________ no extensions will be granted.",
+    "options": ["A) as", "B) but", "C) so", "D) yet"],
+    "answer": "A) as",
+    "explanation": "Giải thích: Từ 'as' ở đây đóng vai trò liên từ chỉ nguyên nhân = 'because' (bởi vì). Dịch nghĩa: Các đề xuất cho dự án phát triển thành phố sắp tới phải được nộp trước cuối tháng, vì không có gia hạn nào được chấp thuận.",
+    "category": "Conjunctions"
+  },
+  {
+    "id": "toeic-p5-28",
+    "question": "The promotional campaign was highly successful, as it generated ________ interest in our new line of eco-friendly products.",
+    "options": ["A) consider", "B) considerable", "C) considerably", "D) consideration"],
+    "answer": "B) considerable",
+    "explanation": "Giải thích: Đứng trước danh từ không đếm được 'interest' cần một tính từ bổ nghĩa. 'considerable' (đáng kể / to lớn) là tính từ. Dịch nghĩa: Chiến dịch quảng bá rất thành công, vì nó đã tạo ra sự quan tâm đáng kể đối với dòng sản phẩm thân thiện với môi trường mới của chúng tôi.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-29",
+    "question": "The lead developer decided to ________ the release date of the application to ensure all software bugs were fixed.",
+    "options": ["A) postpone", "B) register", "C) proceed", "D) initiate"],
+    "answer": "A) postpone",
+    "explanation": "Giải thích: Dựa vào ngữ cảnh 'để đảm bảo tất cả lỗi phần mềm đã được sửa' (to ensure all software bugs were fixed), hành động phù hợp nhất với ngày phát hành (release date) là 'postpone' (trì hoãn). Dịch nghĩa: Nhà phát triển chính đã quyết định trì hoãn ngày phát hành ứng dụng để đảm bảo tất cả các lỗi phần mềm đã được sửa.",
+    "category": "Vocabulary"
+  },
+  {
+    "id": "toeic-p5-30",
+    "question": "Please note that the password provided during registration is ________ and must be changed upon your first login.",
+    "options": ["A) provisional", "B) provisionally", "C) provision", "D) provide"],
+    "answer": "A) provisional",
+    "explanation": "Giải thích: Sau động từ tobe 'is' cần một tính từ. 'provisional' (tạm thời) là tính từ. Dịch nghĩa: Vui lòng lưu ý rằng mật khẩu được cung cấp trong quá trình đăng ký là tạm thời và phải được thay đổi khi bạn đăng nhập lần đầu.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-31",
+    "question": "The company's new policy requires all personnel to obtain written ________ before purchasing office supplies.",
+    "options": ["A) authorized", "B) authoritative", "C) authorization", "D) authorize"],
+    "answer": "C) authorization",
+    "explanation": "Giải thích: Sau tính từ 'written' cần một danh từ để tạo thành cụm danh từ 'written authorization' (sự cho phép bằng văn bản). Dịch nghĩa: Chính sách mới của công ty yêu cầu tất cả nhân viên phải có văn bản ủy quyền trước khi mua văn phòng phẩm.",
+    "category": "Word Form (Noun)"
+  },
+  {
+    "id": "toeic-p5-32",
+    "question": "________ of the new public park has been delayed due to budget cuts approved by the local government council.",
+    "options": ["A) Constructive", "B) Constructor", "C) Construct", "D) Construction"],
+    "answer": "D) Construction",
+    "explanation": "Giải thích: Cần danh từ làm chủ ngữ đứng trước cụm giới từ 'of the new public park'. 'construction' (sự xây dựng) là danh từ chính xác. Dịch nghĩa: Việc xây dựng công viên công cộng mới đã bị trì hoãn do cắt giảm ngân sách được hội đồng chính quyền địa phương thông qua.",
+    "category": "Word Form (Noun)"
+  },
+  {
+    "id": "toeic-p5-33",
+    "question": "The sales director presented the quarterly results, highlighting several ________ markets where demand has surged.",
+    "options": ["A) emerge", "B) emerging", "C) emerged", "D) emergence"],
+    "answer": "B) emerging",
+    "explanation": "Giải thích: Cần một phân từ đóng vai trò tính từ bổ nghĩa cho danh từ 'markets'. 'emerging markets' (thị trường mới nổi) là cụm từ chuyên ngành kinh tế phổ biến. Dịch nghĩa: Giám đốc kinh doanh đã trình bày kết quả hàng quý, nhấn mạnh một số thị trường mới nổi nơi nhu cầu đã tăng mạnh.",
+    "category": "Word Form (Participle)"
+  },
+  {
+    "id": "toeic-p5-34",
+    "question": "The manufacturing plant was temporarily shut down to ensure ________ with the new environmental safety regulations.",
+    "options": ["A) comply", "B) compliant", "C) compliance", "D) complied"],
+    "answer": "C) compliance",
+    "explanation": "Giải thích: Cấu trúc giới từ 'in compliance with' hoặc động từ 'ensure compliance with' (đảm bảo sự tuân thủ quy định). Cần danh từ sau động từ 'ensure'. 'compliance' là danh từ. Dịch nghĩa: Nhà máy sản xuất đã tạm thời đóng cửa để đảm bảo tuân thủ các quy định mới về an toàn môi trường.",
+    "category": "Word Form (Noun)"
+  },
+  {
+    "id": "toeic-p5-35",
+    "question": "The training session was designed to help employees familiarize ________ with the new database management system.",
+    "options": ["A) them", "B) their", "C) themselves", "D) theirs"],
+    "answer": "C) themselves",
+    "explanation": "Giải thích: Cấu trúc phản thân: 'familiarize oneself with something' (tự làm quen với cái gì). Chủ ngữ ở đây tương đương là 'employees' (số nhiều) ➡️ dùng 'themselves'. Dịch nghĩa: Buổi đào tạo được thiết kế để giúp nhân viên tự làm quen với hệ thống quản lý cơ sở dữ liệu mới.",
+    "category": "Pronouns (Reflexive)"
+  },
+  {
+    "id": "toeic-p5-36",
+    "question": "The firm's legal experts reviewed the documents to confirm that all operations were conducted ________.",
+    "options": ["A) law", "B) lawful", "C) lawfully", "D) lawfulness"],
+    "answer": "C) lawfully",
+    "explanation": "Giải thích: Cần một trạng từ bổ nghĩa cho phân từ bị động 'were conducted' (được tiến hành một cách hợp pháp). 'lawfully' là trạng từ. Dịch nghĩa: Các chuyên gia pháp lý của công ty đã xem xét các tài liệu để xác nhận rằng tất cả các hoạt động đều được tiến hành một cách hợp pháp.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-37",
+    "question": "________ the laboratory results are verified by an independent agency, the drug will not be approved for public use.",
+    "options": ["A) Until", "B) During", "C) Because", "D) While"],
+    "answer": "A) Until",
+    "explanation": "Giải thích: 'Until' (Cho đến khi) đứng trước một mệnh đề chỉ thời gian hoặc điều kiện. Dịch nghĩa: Cho đến khi kết quả phòng thí nghiệm được xác minh bởi một cơ quan độc lập, loại thuốc này sẽ không được chấp thuận cho sử dụng công cộng.",
+    "category": "Conjunctions"
+  },
+  {
+    "id": "toeic-p5-38",
+    "question": "The client requested a ________ response to their inquiry regarding the shipment delay.",
+    "options": ["A) quicken", "B) quick", "C) quickly", "D) quickness"],
+    "answer": "B) quick",
+    "explanation": "Giải thích: Đứng trước danh từ 'response' cần một tính từ bổ nghĩa. 'quick' (nhanh chóng) là tính từ. Dịch nghĩa: Khách hàng đã yêu cầu phản hồi nhanh chóng đối với thắc mắc của họ liên quan đến việc giao hàng bị chậm trễ.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-39",
+    "question": "The marketing department needs to create a more ________ representation of the target demographics for the new campaign.",
+    "options": ["A) accuracy", "B) accurate", "C) accurately", "D) accurateness"],
+    "answer": "B) accurate",
+    "explanation": "Giải thích: Đứng trước danh từ 'representation' cần một tính từ bổ nghĩa. 'accurate' (chính xác) là tính từ. Dịch nghĩa: Bộ phận tiếp thị cần tạo ra một mô tả chính xác hơn về nhóm nhân khẩu học mục tiêu cho chiến dịch mới.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-40",
+    "question": "The administrative assistant is responsible for organizing files and ________ incoming telephone calls.",
+    "options": ["A) direct", "B) directing", "C) directed", "D) direction"],
+    "answer": "B) directing",
+    "explanation": "Giải thích: Cấu trúc song song liên kết bằng 'and'. 'responsible for + V_ing ... and + V_ing'. Đứng trước 'and' là 'organizing' ➡️ Từ sau 'and' cũng phải chia dạng V_ing: 'directing'. Dịch nghĩa: Trợ lý hành chính chịu trách nhiệm sắp xếp hồ sơ và điều chuyển các cuộc điện thoại gọi đến.",
+    "category": "Parallel Structure"
+  },
+  {
+    "id": "toeic-p5-41",
+    "question": "The company decided to construct its new research facility adjacent ________ the state university campus.",
+    "options": ["A) to", "B) at", "C) with", "D) from"],
+    "answer": "A) to",
+    "explanation": "Giải thích: Cụm giới từ cố định: 'adjacent to' (kế bên / liền kề với cái gì). Dịch nghĩa: Công ty quyết định xây dựng cơ sở nghiên cứu mới của mình liền kề với khuôn viên trường đại học bang.",
+    "category": "Collocation"
+  },
+  {
+    "id": "toeic-p5-42",
+    "question": "All promotional materials must be approved by the brand manager before they can be ________ distributed.",
+    "options": ["A) public", "B) publicly", "C) publicity", "D) publicize"],
+    "answer": "B) publicly",
+    "explanation": "Giải thích: Trạng từ 'publicly' bổ nghĩa cho phân từ bị động 'distributed' (được phân phối công khai). Dịch nghĩa: Tất cả các tài liệu quảng cáo phải được phê duyệt bởi giám đốc thương hiệu trước khi chúng có thể được phân phối công khai.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-43",
+    "question": "The contract negotiations were ________ successful, resulting in a signed agreement within just three days.",
+    "options": ["A) remark", "B) remarkable", "C) remarkably", "D) remarkableness"],
+    "answer": "C) remarkably",
+    "explanation": "Giải thích: Trạng từ 'remarkably' (đáng kể / xuất sắc) đứng trước để bổ nghĩa cho tính từ 'successful'. Dịch nghĩa: Các cuộc đàm phán hợp đồng đã thành công một cách đáng kinh ngạc, dẫn đến một thỏa thuận được ký kết chỉ trong vòng ba ngày.",
+    "category": "Word Form (Adverb)"
+  },
+  {
+    "id": "toeic-p5-44",
+    "question": "The research facility was built to study the long-term ________ of climate change on crop yield.",
+    "options": ["A) affect", "B) effects", "C) effective", "D) effectively"],
+    "answer": "B) effects",
+    "explanation": "Giải thích: Sau tính từ 'long-term' và mạo từ 'the' cần một danh từ. 'effect' (tác động / ảnh hưởng) là danh từ (thường ở số nhiều 'effects'). 'affect' là động từ. Dịch nghĩa: Cơ sở nghiên cứu được xây dựng để nghiên cứu những tác động lâu dài của biến đổi khí hậu đối với năng suất cây trồng.",
+    "category": "Vocabulary (Word Choice)"
+  },
+  {
+    "id": "toeic-p5-45",
+    "question": "The newly updated policy will take ________ starting next month, affecting all part-time and full-time employees.",
+    "options": ["A) effect", "B) effective", "C) effectively", "D) affect"],
+    "answer": "A) effect",
+    "explanation": "Giải thích: Cụm từ cố định 'take effect' (có hiệu lực). Dịch nghĩa: Chính sách mới được cập nhật sẽ có hiệu lực bắt đầu từ tháng tới, ảnh hưởng đến tất cả nhân viên bán thời gian và toàn thời gian.",
+    "category": "Collocation"
+  },
+  {
+    "id": "toeic-p5-46",
+    "question": "The public library is located within ________ distance of the subway station, making it very accessible.",
+    "options": ["A) walk", "B) walked", "C) walking", "D) walks"],
+    "answer": "C) walking",
+    "explanation": "Giải thích: Cụm từ cố định 'within walking distance' (trong khoảng cách đi bộ / rất gần). Dịch nghĩa: Thư viện công cộng nằm trong khoảng cách đi bộ đến ga tàu điện ngầm, giúp mọi người rất dễ tiếp cận.",
+    "category": "Collocation"
+  },
+  {
+    "id": "toeic-p5-47",
+    "question": "Mr. Vance will oversee the installation of the security system, ________ will begin tomorrow morning.",
+    "options": ["A) who", "B) which", "C) where", "D) whose"],
+    "answer": "B) which",
+    "explanation": "Giải thích: Sử dụng đại từ quan hệ thay thế cho danh từ chỉ vật 'the installation of the security system' làm chủ ngữ cho mệnh đề quan hệ phía sau. Dùng 'which'. Dịch nghĩa: Ông Vance sẽ giám sát việc lắp đặt hệ thống an ninh, việc này sẽ bắt đầu vào sáng mai.",
+    "category": "Relative Pronouns"
+  },
+  {
+    "id": "toeic-p5-48",
+    "question": "The customer was highly satisfied with the prompt service and ________ response from the technical support desk.",
+    "options": ["A) courteous", "B) courtesy", "C) courteously", "D) court"],
+    "answer": "A) courteous",
+    "explanation": "Giải thích: Trước danh từ 'response' cần một tính từ bổ nghĩa. 'courteous' (lịch sự / nhã nhặn) là tính từ. Dịch nghĩa: Khách hàng rất hài lòng với dịch vụ nhanh chóng và phản hồi lịch sự từ bàn hỗ trợ kỹ thuật.",
+    "category": "Word Form (Adjective)"
+  },
+  {
+    "id": "toeic-p5-49",
+    "question": "________ any technical issues arise, please contact the IT help desk immediately at extension 404.",
+    "options": ["A) Should", "B) Would", "C) Could", "D) Might"],
+    "answer": "A) Should",
+    "explanation": "Giải thích: Đảo ngữ câu điều kiện loại 1: `Should + S + V_inf, S + will/please + V_inf`. Thực chất câu này là `If any technical issues arise...` viết đảo ngữ thành `Should any technical issues arise...`. Dịch nghĩa: Nếu có bất kỳ sự cố kỹ thuật nào phát sinh, vui lòng liên hệ với bàn trợ giúp CNTT ngay lập tức theo số máy lẻ 404.",
+    "category": "Inversion (Đảo ngữ)"
+  },
+  {
+    "id": "toeic-p5-50",
+    "question": "All personnel are reminded that safety goggles must be worn ________ inside the manufacturing laboratory.",
+    "options": ["A) at all times", "&quot;B) sometimes&quot;", "C) rarely", "D) occasionally"],
+    "answer": "A) at all times",
+    "explanation": "Giải thích: Cụm từ cố định 'at all times' = 'always' (mọi lúc / luôn luôn). Dịch nghĩa: Tất cả nhân viên được nhắc nhở rằng kính bảo hộ phải luôn được đeo khi ở bên trong phòng thí nghiệm sản xuất.",
+    "category": "Collocation"
+  }
+]

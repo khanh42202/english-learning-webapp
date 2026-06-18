@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trợ lý Ôn tập Tiếng Anh của Khánh</title>
+  <!-- Google Fonts: Outfit (Headings) & Plus Jakarta Sans (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons (Thin & Light styles supported) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Inline theme initializer to prevent flashing -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('theme');
+      if (savedTheme === 'light' || (!savedTheme && window.matchMedia && !window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('light-mode');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Mesh Gradient Background Orbs -->
+  <div class="mesh-gradient-bg">
+    <div class="mesh-orb orb-1"></div>
+    <div class="mesh-orb orb-2"></div>
+    <div class="mesh-orb orb-3"></div>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="brand-name">
+          <h2>Antigravity</h2>
+          <span>Study Room</span>
+        </div>
+      </div>
+      
+      <nav class="nav-menu">
+        <button class="nav-item active" id="nav-dashboard">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Tổng quan</span>
+        </button>
+        <button class="nav-item" id="nav-mistakes">
+          <i class="fa-solid fa-circle-xmark"></i>
+          <span>Làm lại câu sai</span>
+        </button>
+        <button class="nav-item" id="nav-vocab">
+          <i class="fa-solid fa-clone"></i>
+          <span>Từ vựng phản xạ</span>
+        </button>
+        <button class="nav-item" id="nav-grammar">
+          <i class="fa-solid fa-book-open"></i>
+          <span>Cấu trúc ngữ pháp</span>
+        </button>
+        <button class="nav-item" id="nav-chat">
+          <i class="fa-solid fa-comments"></i>
+          <span>Gia sư AI</span>
+        </button>
+        <button class="nav-item" id="nav-toeic">
+          <i class="fa-solid fa-file-signature"></i>
+          <span>Luyện đề TOEIC (P5)</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-profile">
+          <div class="avatar">K</div>
+          <div class="user-info">
+            <h4>Khánh</h4>
+            <span>Lộ trình TOEIC 900+</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top header bar -->
+      <header class="top-bar">
+        <h1 id="page-title">Tổng quan</h1>
+        <div class="top-bar-right">
+          <button class="theme-toggle-btn" id="theme-toggle-btn" title="Chuyển chế độ Sáng/Tối">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="api-key-container">
+            <i class="fa-solid fa-key"></i>
+            <input type="password" id="api-key-input" placeholder="Nhập Gemini API Key..." title="Cần API Key để chat với Gia sư">
+          </div>
+          <div class="system-status">
+            <span class="status-indicator"></span>
+            <span>Đồng bộ Obsidian: OK</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Sections -->
+      <div class="content-body">
+        
+        <!-- SECTION: DASHBOARD -->
+        <section id="section-dashboard" class="view-section active-section">
+          <div class="welcome-banner-outer double-bezel-outer">
+            <div class="welcome-banner-inner double-bezel-inner">
+              <h2>Chào mừng quay trở lại, Khánh</h2>
+              <p>Hôm nay bạn muốn củng cố kiến thức gì? Hãy chọn một chế độ bên dưới hoặc ở thanh bên để bắt đầu ôn tập.</p>
+            </div>
+          </div>
+          
+          <div class="stats-grid">
+            <div class="stat-card-outer double-bezel-outer">
+              <div class="stat-card-inner double-bezel-inner">
+                <div class="stat-icon red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="stat-data">
+                  <h3 id="stat-mistakes">--</h3>
+                  <p>Lỗi sai cần khắc phục</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="stat-card-outer double-bezel-outer">
+              <div class="stat-card-inner double-bezel-inner">
+                <div class="stat-icon green"><i class="fa-solid fa-layer-group"></i></div>
+                <div class="stat-data">
+                  <h3 id="stat-vocab">--</h3>
+                  <p>Từ vựng ôn tập (SR)</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="stat-card-outer double-bezel-outer">
+              <div class="stat-card-inner double-bezel-inner">
+                <div class="stat-icon blue"><i class="fa-solid fa-book"></i></div>
+                <div class="stat-data">
+                  <h3 id="stat-grammar">--</h3>
+                  <p>Chủ điểm ngữ pháp</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-actions">
+            <h3>Bắt đầu nhanh</h3>
+            <div class="action-buttons">
+              <button class="action-btn-outer double-bezel-outer" onclick="app.switchView('mistakes')">
+                <span class="action-btn-inner double-bezel-inner">
+                  <span class="action-btn-icon-wrapper"><i class="fa-solid fa-rotate-left"></i></span>
+                  <h4>Luyện tập lỗi sai</h4>
+                  <p>Làm lại các câu bạn đã làm sai trên MyEnglishLab</p>
+                </span>
+              </button>
+              <button class="action-btn-outer double-bezel-outer" onclick="app.switchView('vocab')">
+                <span class="action-btn-inner double-bezel-inner">
+                  <span class="action-btn-icon-wrapper"><i class="fa-solid fa-bolt"></i></span>
+                  <h4>Từ vựng phản xạ</h4>
+                  <p>Ôn tập cụm động từ và từ vựng theo thuật toán</p>
+                </span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: MISTAKE PRACTICE -->
+        <section id="section-mistakes" class="view-section">
+          <div class="quiz-container-outer double-bezel-outer">
+            <div class="quiz-container-inner double-bezel-inner">
+              <div class="quiz-header">
+                <span class="badge" id="mistake-topic">Chủ đề</span>
+                <span class="progress-text" id="mistake-progress">Câu 1 / 10</span>
+              </div>
+              
+              <div class="question-box">
+                <span class="label">Câu gốc bị sai:</span>
+                <div class="sentence-display text-danger" id="mistake-wrong-text">
+                  The journey was not difficult than I expected.
+                </div>
+              </div>
+
+              <div class="answer-box">
+                <span class="label">Nhập lại câu sửa đúng của bạn:</span>
+                <input type="text" id="mistake-input" autocomplete="off" placeholder="Gõ câu đúng hoàn chỉnh vào đây...">
+                
+                <div class="button-row">
+                  <button class="btn btn-primary" id="btn-submit-mistake">Kiểm tra đáp án</button>
+                  <button class="btn btn-secondary" id="btn-next-mistake" style="display: none;">Câu tiếp theo <i class="fa-solid fa-arrow-right"></i></button>
+                  <button class="btn btn-outline" id="btn-show-screenshot" style="display: none;">
+                    <i class="fa-solid fa-image"></i> Xem ảnh bài làm
+                  </button>
+                </div>
+              </div>
+
+              <!-- Quiz feedback area -->
+              <div class="feedback-panel" id="mistake-feedback" style="display: none;">
+                <div class="feedback-header">
+                  <i class="fa-solid" id="feedback-icon"></i>
+                  <h4 id="feedback-title">Đáp án chính xác!</h4>
+                </div>
+                <div class="feedback-content">
+                  <div class="comparison-view" id="feedback-comparison"></div>
+                  <div class="explanation-box" id="feedback-explanation"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: VOCAB FLASHCARDS -->
+        <!-- SECTION: VOCAB FLASHCARDS -->
+        <section id="section-vocab" class="view-section">
+          <!-- Quizlet Mode Switcher Tabs -->
+          <div class="viewer-tabs" style="margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto; justify-content: center; display: flex; gap: 10px;">
+            <button class="tab-btn active" id="vocab-tab-card" onclick="app.switchVocabMode('card')">
+              <i class="fa-solid fa-clone"></i><span>Thẻ ghi nhớ</span>
+            </button>
+            <button class="tab-btn" id="vocab-tab-quiz" onclick="app.switchVocabMode('quiz')">
+              <i class="fa-solid fa-list-ul"></i><span>Trắc nghiệm</span>
+            </button>
+            <button class="tab-btn" id="vocab-tab-write" onclick="app.switchVocabMode('write')">
+              <i class="fa-solid fa-pen-to-square"></i><span>Gõ từ vựng</span>
+            </button>
+          </div>
+
+          <!-- Mode 1: Flashcard View -->
+          <div id="vocab-card-view" class="flashcard-layout">
+            <div class="flashcard-container">
+              <div class="flashcard" id="vocab-card">
+                <div class="card-face card-front double-bezel-outer">
+                  <div class="card-face-inner double-bezel-inner">
+                    <span class="card-category" id="vocab-cat">Phrasal Verb</span>
+                    <div class="card-question" id="vocab-question">Từ tiếng Việt / Định nghĩa</div>
+                    <div class="card-instruction">Click để lật xem đáp án</div>
+                  </div>
+                </div>
+                <div class="card-face card-back double-bezel-outer">
+                  <div class="card-face-inner double-bezel-inner">
+                    <span class="card-category" id="vocab-back-cat">Phrasal Verb</span>
+                    <div class="card-answer" id="vocab-answer">English Word</div>
+                    <div class="card-instruction">Bạn nhớ từ này ở mức nào?</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="vocab-controls" id="vocab-controls" style="visibility: hidden;">
+              <button class="btn btn-danger" onclick="app.rateVocab('hard')">Chưa nhớ</button>
+              <button class="btn btn-warning" onclick="app.rateVocab('good')">Tàm tạm</button>
+              <button class="btn btn-success" onclick="app.rateVocab('easy')">Đã thuộc</button>
+            </div>
+            
+            <div class="vocab-keyboard-tips" style="font-size: 11px; color: var(--text-muted); text-align: center; margin-top: 5px; font-weight: 500;">
+              Phím tắt: <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">Space</kbd> để lật | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">←</kbd> Chưa nhớ | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">↓</kbd> Tàm tạm | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">→</kbd> Đã thuộc
+            </div>
+
+            <div class="vocab-stats">
+              <span id="vocab-card-progress">Thẻ 1 / --</span>
+            </div>
+          </div>
+
+          <!-- Mode 2: Quiz View -->
+          <div id="vocab-quiz-view" class="flashcard-layout" style="display: none;">
+            <div class="quiz-container-outer double-bezel-outer" style="width: 100%;">
+              <div class="quiz-container-inner double-bezel-inner" style="padding: 30px; display: flex; flex-direction: column; align-items: stretch; justify-content: center; min-height: 380px;">
+                <span class="card-category" id="vocab-quiz-cat" style="align-self: center; margin-bottom: 20px;">Trắc nghiệm từ vựng</span>
+                <div class="card-question" id="vocab-quiz-question" style="font-size: 20px; font-weight: 500; text-align: center; margin: 20px 0; min-height: 80px; display: flex; align-items: center; justify-content: center; color: var(--text-primary);">Định nghĩa</div>
+                
+                <div class="options-box" id="vocab-quiz-options" style="margin-top: 20px;">
+                  <!-- Multiple choice options will render here -->
+                </div>
+                
+                <div class="button-row" style="margin-top: 20px; justify-content: center;">
+                  <button class="btn btn-secondary btn-sm" id="btn-next-vocab-quiz" style="display: none;">
+                    Câu tiếp theo <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="vocab-stats">
+              <span id="vocab-quiz-progress">Câu 1 / --</span>
+            </div>
+          </div>
+
+          <!-- Mode 3: Write View -->
+          <div id="vocab-write-view" class="flashcard-layout" style="display: none;">
+            <div class="quiz-container-outer double-bezel-outer" style="width: 100%;">
+              <div class="quiz-container-inner double-bezel-inner" style="padding: 30px; display: flex; flex-direction: column; align-items: stretch; justify-content: center; min-height: 380px;">
+                <span class="card-category" id="vocab-write-cat" style="align-self: center; margin-bottom: 20px;">Tự viết từ vựng</span>
+                <div class="card-question" id="vocab-write-question" style="font-size: 20px; font-weight: 500; text-align: center; margin: 20px 0; min-height: 80px; display: flex; align-items: center; justify-content: center; color: var(--text-primary);">Định nghĩa</div>
+                
+                <div class="answer-box" style="margin-bottom: 10px;">
+                  <input type="text" id="vocab-write-input" autocomplete="off" placeholder="Gõ từ tiếng Anh vào đây..." style="margin-bottom: 15px; width: 100%;">
+                  
+                  <div class="button-row" style="justify-content: flex-start;">
+                    <button class="btn btn-primary btn-sm" id="btn-submit-vocab-write">Kiểm tra</button>
+                    <button class="btn btn-secondary btn-sm" id="btn-next-vocab-write" style="display: none;">
+                      Câu tiếp theo <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="feedback-panel" id="vocab-write-feedback" style="display: none; margin-top: 15px;">
+                  <div class="feedback-header" id="vocab-write-feedback-header">
+                    <i class="fa-solid" id="vocab-write-feedback-icon"></i>
+                    <h4 id="vocab-write-feedback-title">Chính xác!</h4>
+                  </div>
+                  <div class="feedback-content" style="margin-top: 12px;">
+                    <div class="comparison-view" id="vocab-write-comparison"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="vocab-stats">
+              <span id="vocab-write-progress">Câu 1 / --</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: GRAMMAR REVIEW -->
+        <section id="section-grammar" class="view-section">
+          <div class="grammar-layout">
+            <!-- Left: Sidebar search & list -->
+            <div class="grammar-sidebar-outer double-bezel-outer">
+              <div class="grammar-sidebar-inner double-bezel-inner">
+                <div class="search-box">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <input type="text" id="grammar-search" placeholder="Tìm kiếm ngữ pháp...">
+                </div>
+                <div class="grammar-menu" id="grammar-menu-list">
+                  <!-- Dynamic topic buttons loaded here -->
+                </div>
+              </div>
+            </div>
+            
+            <!-- Right: Dynamic note viewer -->
+            <div class="grammar-viewer-outer double-bezel-outer" id="grammar-viewer-container">
+              <div class="grammar-viewer-inner double-bezel-inner">
+                <div id="grammar-viewer-empty" class="viewer-empty">
+                  <i class="fa-solid fa-book-open"></i>
+                  <p>Chọn một chủ điểm ngữ pháp ở danh sách bên trái để bắt đầu ôn tập</p>
+                </div>
+                <div id="grammar-viewer-content" style="display: none;">
+                  <div class="viewer-header">
+                    <h2 id="viewer-title">Comparison</h2>
+                    <div class="viewer-badges">
+                      <span class="badge" id="viewer-difficulty">Medium</span>
+                    </div>
+                  </div>
+                  
+                  <div class="viewer-tabs">
+                    <button class="tab-btn active" id="tab-btn-formula" onclick="app.switchGrammarTab('formula')">
+                      <i class="fa-solid fa-circle-nodes"></i><span>Công thức</span>
+                    </button>
+                    <button class="tab-btn" id="tab-btn-traps" onclick="app.switchGrammarTab('traps')">
+                      <i class="fa-solid fa-triangle-exclamation"></i><span>Bẫy phòng thi</span>
+                    </button>
+                    <button class="tab-btn" id="tab-btn-practice" onclick="app.switchGrammarTab('practice')">
+                      <i class="fa-solid fa-bolt"></i><span>Luyện phản xạ</span>
+                    </button>
+                  </div>
+                  
+                  <div class="tab-content" id="tab-content-formula">
+                    <!-- Formula HTML -->
+                  </div>
+                  <div class="tab-content" id="tab-content-traps" style="display: none;">
+                    <!-- Traps HTML -->
+                  </div>
+                  <div class="tab-content" id="tab-content-practice" style="display: none;">
+                    <!-- Practice Flashcards HTML -->
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: AI CHAT TUTOR -->
+        <section id="section-chat" class="view-section">
+          <div class="chat-layout-outer double-bezel-outer">
+            <div class="chat-layout-inner double-bezel-inner">
+              <div class="chat-header">
+                <div class="chat-tutor-info">
+                  <div class="chat-avatar"><i class="fa-solid fa-robot"></i></div>
+                  <div class="chat-tutor-meta">
+                    <h3>Antigravity Tutor</h3>
+                    <span>Phân tích lỗi sai & tự động lưu vào Obsidian Vault của bạn</span>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="chat-messages" id="chat-messages-container">
+                <div class="chat-bubble bot">
+                  Chào Khánh! Tôi là Gia sư tiếng Anh AI của bạn. Bạn có thể hỏi tôi bất kỳ từ vựng nào, giải thích ngữ pháp, hoặc gửi một câu làm sai để tôi chữa và tự động lưu vào Obsidian Vault của bạn!
+                </div>
+              </div>
+              
+              <div class="chat-input-area">
+                <input type="text" id="chat-user-input" autocomplete="off" placeholder="Gõ câu hỏi của bạn (ví dụ: 'từ dividend nghĩa là gì' hoặc 'Tôi làm sai: everything seem -> everything seems')...">
+                <button class="btn btn-primary" id="btn-send-chat"><i class="fa-solid fa-paper-plane"></i></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: TOEIC PRACTICE -->
+        <section id="section-toeic" class="view-section">
+          <div class="toeic-layout">
+            <!-- Left Sidebar: Filters & Settings -->
+            <div class="toeic-sidebar">
+              <!-- Settings Section (Cào đề) -->
+              <div class="toeic-sidebar-card-outer double-bezel-outer" id="toeic-crawler-card" style="display: none;">
+                <div class="toeic-sidebar-card-inner double-bezel-inner">
+                  <h3><i class="fa-solid fa-cloud-arrow-down"></i> Cài đặt cào đề</h3>
+                  <div class="settings-form">
+                    <div class="input-group">
+                      <label for="crawler-sessionid">Session ID Cookie</label>
+                      <input type="text" id="crawler-sessionid" placeholder="Nhập sessionid...">
+                    </div>
+                    <div class="input-group">
+                      <label for="crawler-csrftoken">CSRF Token Cookie</label>
+                      <input type="text" id="crawler-csrftoken" placeholder="Nhập csrftoken...">
+                    </div>
+                    <div class="input-group">
+                      <label for="crawler-testid">Mã đề hoặc Link Study4</label>
+                      <input type="text" id="crawler-testid" placeholder="Ví dụ: 1209, 1210...">
+                    </div>
+                    <button class="btn btn-primary btn-block" id="btn-start-crawl">
+                      <i class="fa-solid fa-spider"></i> Bắt đầu cào dữ liệu
+                    </button>
+                  </div>
+                  <!-- Crawl status display -->
+                  <div id="crawl-status" class="crawl-status" style="display: none;">
+                    <span class="spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                    <span class="status-msg">Đang cào dữ liệu...</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Filter Section -->
+              <div class="toeic-sidebar-card-outer double-bezel-outer filters-card">
+                <div class="toeic-sidebar-card-inner double-bezel-inner">
+                  <h3 style="display: flex; align-items: center; width: 100%;">
+                    <i class="fa-solid fa-filter"></i> <span style="margin-left: 10px;">Bộ lọc câu hỏi</span>
+                    <button class="crawler-toggle-btn" id="crawler-toggle-btn" title="Hiện/Ẩn Cài đặt cào đề" style="margin-left: auto; background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: 13px; display: flex; align-items: center; gap: 4px; transition: var(--transition-fast);">
+                      <i class="fa-solid fa-cloud-arrow-down"></i> <span style="font-size: 11px; font-weight: 500; font-family: var(--font-body);">Cào đề</span>
+                    </button>
+                  </h3>
+                  
+                  <div class="filter-group">
+                    <label for="toeic-filter-source">Đề thi (Source)</label>
+                    <select id="toeic-filter-source">
+                      <option value="all">Tất cả đề thi</option>
+                    </select>
+                  </div>
+
+                  <div class="filter-group">
+                    <label for="toeic-filter-category">Chủ điểm ngữ pháp</label>
+                    <select id="toeic-filter-category">
+                      <option value="all">Tất cả chủ điểm</option>
+                    </select>
+                  </div>
+
+                  <div class="filter-group">
+                    <label for="toeic-filter-status">Trạng thái ôn tập</label>
+                    <select id="toeic-filter-status">
+                      <option value="all">Tất cả câu hỏi</option>
+                      <option value="unanswered">Chưa làm</option>
+                      <option value="incorrect">Làm sai</option>
+                      <option value="mastered">Đã thành thạo</option>
+                    </select>
+                  </div>
+
+                  <button class="btn btn-outline btn-block" id="btn-reset-toeic-progress" style="margin-top: 15px;">
+                    <i class="fa-solid fa-rotate-left"></i> Reset tiến độ
+                  </button>
+                </div>
+              </div>
+
+              <!-- Question Navigation Section -->
+              <div class="toeic-sidebar-card-outer double-bezel-outer" id="toeic-questions-list-card" style="display: none;">
+                <div class="toeic-sidebar-card-inner double-bezel-inner">
+                  <h3><i class="fa-solid fa-list-ol"></i> Danh sách câu hỏi</h3>
+                  <div class="toeic-nav-grid" id="toeic-nav-grid"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Area: Question View & Progress -->
+            <div class="toeic-viewer-outer double-bezel-outer">
+              <div class="toeic-viewer-inner double-bezel-inner">
+                
+                <!-- Scrollable Body -->
+                <div class="toeic-viewer-body">
+                  <!-- Premium Progress Tracker -->
+                  <div class="toeic-progress-tracker">
+                    <div class="progress-info">
+                      <span class="badge" id="toeic-category">Ngữ pháp</span>
+                      <span class="progress-text" id="toeic-progress">Câu 1 / 20</span>
+                    </div>
+                    <div class="progress-bar-container">
+                      <div class="progress-bar-fill" id="toeic-progress-bar" style="width: 0%;"></div>
+                    </div>
+                    <div class="progress-stats-mini">
+                      <span id="toeic-correct-count"><i class="fa-solid fa-circle-check" style="color: var(--accent-green);"></i> Đúng: 0</span>
+                      <span id="toeic-incorrect-count"><i class="fa-solid fa-circle-xmark" style="color: var(--accent-red);"></i> Sai: 0</span>
+                      <span id="toeic-source-label" style="margin-left: auto; color: var(--text-muted);"><i class="fa-solid fa-database"></i> Nguồn: --</span>
+                    </div>
+                  </div>
+
+                  <div class="question-box" style="margin-top: 12px;">
+                    <span class="label">Câu hỏi TOEIC Part 5:</span>
+                    <div class="sentence-display" id="toeic-question-text">
+                      Đang tải câu hỏi...
+                    </div>
+                  </div>
+
+                  <div class="options-box" id="toeic-options-container">
+                    <!-- Option buttons render here -->
+                  </div>
+
+                  <!-- Navigation buttons and feedback panel are placed inline below options -->
+                  <div class="button-row" style="margin-top: 10px;">
+                    <button class="btn btn-outline btn-sm" id="btn-prev-toeic">
+                      <i class="fa-solid fa-arrow-left"></i> Câu trước
+                    </button>
+                    <button class="btn btn-secondary btn-sm" id="btn-next-toeic">
+                      Câu tiếp theo <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                  </div>
+
+                  <div class="feedback-panel" id="toeic-feedback" style="display: none; margin-top: 15px;">
+                    <div class="feedback-header" id="toeic-feedback-header">
+                      <i class="fa-solid" id="toeic-feedback-icon"></i>
+                      <h4 id="toeic-feedback-title">Chính xác!</h4>
+                    </div>
+                    <div class="feedback-content" style="margin-top: 12px;">
+                      <div class="explanation-box" id="toeic-explanation"></div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Image Lightbox Modal -->
+  <div class="modal-overlay" id="image-modal" style="display: none;">
+    <div class="modal-container-outer double-bezel-outer">
+      <div class="modal-container-inner double-bezel-inner">
+        <button class="modal-close" id="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+        <img src="" alt="Screenshot" id="modal-img">
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

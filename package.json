@@ -1,0 +1,21 @@
+{
+  "name": "english-learning-webapp",
+  "version": "1.0.0",
+  "description": "Web app to review English mistakes, grammar, and vocabulary from Obsidian Vault",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "client": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
