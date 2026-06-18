@@ -241,6 +241,18 @@ class App {
         this.rateVocab('easy');
       }
     });
+
+    // Determine initial view from URL hash, default to dashboard
+    const initialView = window.location.hash.replace('#', '') || 'dashboard';
+    this.switchView(initialView);
+
+    // Listen to hash changes for browser navigation
+    window.addEventListener('hashchange', () => {
+      const viewName = window.location.hash.replace('#', '') || 'dashboard';
+      if (this.state.activeView !== viewName) {
+        this.switchView(viewName);
+      }
+    });
   }
 
   // Toggle Theme
@@ -267,19 +279,29 @@ class App {
 
   // Switch between views
   switchView(viewName) {
+    const validViews = ['dashboard', 'mistakes', 'vocab', 'grammar', 'chat', 'toeic'];
+    if (!validViews.includes(viewName)) {
+      viewName = 'dashboard';
+    }
+
     this.state.activeView = viewName;
+    if (window.location.hash !== '#' + viewName) {
+      window.location.hash = viewName;
+    }
 
     // Toggle active classes in sidebar
     document.querySelectorAll('.nav-item').forEach(btn => {
       btn.classList.remove('active');
     });
-    document.getElementById(`nav-${viewName}`).classList.add('active');
+    const navBtn = document.getElementById(`nav-${viewName}`);
+    if (navBtn) navBtn.classList.add('active');
 
     // Toggle view sections
     document.querySelectorAll('.view-section').forEach(sec => {
       sec.classList.remove('active-section');
     });
-    document.getElementById(`section-${viewName}`).classList.add('active-section');
+    const sectionEl = document.getElementById(`section-${viewName}`);
+    if (sectionEl) sectionEl.classList.add('active-section');
 
     // Update title
     const titles = {
@@ -290,7 +312,8 @@ class App {
       chat: 'Gia sư tiếng Anh AI',
       toeic: 'Luyện đề TOEIC Part 5'
     };
-    document.getElementById('page-title').innerText = titles[viewName];
+    const pageTitleEl = document.getElementById('page-title');
+    if (pageTitleEl) pageTitleEl.innerText = titles[viewName];
 
     // Trigger view-specific loads
     if (viewName === 'dashboard') {
