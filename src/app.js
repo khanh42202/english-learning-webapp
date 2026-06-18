@@ -224,13 +224,19 @@ class App {
             controls.style.visibility = 'hidden';
           }
         }
-      } else if (e.key === '1' || e.key === 'ArrowLeft') {
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        this.prevVocabCard();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        this.nextVocabCard();
+      } else if (e.key === '1') {
         e.preventDefault();
         this.rateVocab('hard');
       } else if (e.key === '2' || e.key === 'ArrowDown') {
         e.preventDefault();
         this.rateVocab('good');
-      } else if (e.key === '3' || e.key === 'ArrowRight') {
+      } else if (e.key === '3') {
         e.preventDefault();
         this.rateVocab('easy');
       }
@@ -549,6 +555,26 @@ class App {
     document.getElementById('vocab-answer').innerText = current.answer;
 
     document.getElementById('vocab-card-progress').innerText = `Thẻ ${this.state.currentVocabIdx + 1} / ${cards.length}`;
+  }
+
+  prevVocabCard() {
+    const cards = this.state.vocabCards || [];
+    if (cards.length === 0) return;
+    this.state.currentVocabIdx--;
+    if (this.state.currentVocabIdx < 0) {
+      this.state.currentVocabIdx = cards.length - 1;
+    }
+    this.renderActiveVocabMode();
+  }
+
+  nextVocabCard() {
+    const cards = this.state.vocabCards || [];
+    if (cards.length === 0) return;
+    this.state.currentVocabIdx++;
+    if (this.state.currentVocabIdx >= cards.length) {
+      this.state.currentVocabIdx = 0;
+    }
+    this.renderActiveVocabMode();
   }
 
   rateVocab(rating) {

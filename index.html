@@ -247,6 +247,16 @@
               </div>
             </div>
 
+            <!-- Navigation Buttons (Always visible in Flashcard mode) -->
+            <div class="button-row" style="margin-top: 5px; width: 100%; justify-content: center; gap: 20px;">
+              <button class="btn btn-outline btn-sm" onclick="app.prevVocabCard()">
+                <i class="fa-solid fa-arrow-left"></i> Thẻ trước
+              </button>
+              <button class="btn btn-outline btn-sm" onclick="app.nextVocabCard()">
+                Thẻ tiếp theo <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+
             <div class="vocab-controls" id="vocab-controls" style="visibility: hidden;">
               <button class="btn btn-danger" onclick="app.rateVocab('hard')">Chưa nhớ</button>
               <button class="btn btn-warning" onclick="app.rateVocab('good')">Tàm tạm</button>
@@ -254,7 +264,7 @@
             </div>
             
             <div class="vocab-keyboard-tips" style="font-size: 11px; color: var(--text-muted); text-align: center; margin-top: 5px; font-weight: 500;">
-              Phím tắt: <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">Space</kbd> để lật | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">←</kbd> Chưa nhớ | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">↓</kbd> Tàm tạm | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">→</kbd> Đã thuộc
+              Phím tắt: <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">Space</kbd> để lật | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">←</kbd> Thẻ trước | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">→</kbd> Thẻ tiếp theo | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">1</kbd> Chưa nhớ | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">2</kbd> hoặc <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">↓</kbd> Tàm tạm | <kbd style="background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; font-family: inherit;">3</kbd> Đã thuộc
             </div>
 
             <div class="vocab-stats">
